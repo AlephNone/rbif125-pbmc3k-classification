@@ -1,0 +1,3 @@
+stage,n_cells,n_genes,median_genes_per_cell,median_total_counts,median_pct_mt,min_genes_filter,min_cells_filter,max_pct_mt_filter,n_hvg
+Pre-QC,2638,32738,820.0,2214.0,2.0086193084716797,200,3,5.0,2000
+Post-QC,2638,13656,819.0,2213.0,2.010702610015869,200,3,5.0,2000
